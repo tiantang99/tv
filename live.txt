@@ -372,11 +372,11 @@ http://konicax.wicp.net:8686/地方/CHC动作电影?cors
 #EXTINF:-1 tvg-id="影迷电影" tvg-name="影迷电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC影迷电影.png" group-title="🐠影视频道",CHC影迷电影
 http://konicax.wicp.net:8686/地方/CHC影迷电影?cors
 #EXTINF:-1 tvg-id="淘剧场" tvg-name="淘剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/淘剧场.png" group-title="🐠影视频道",IPTV淘剧场
-http://114.250.20.79:4022/rtp/239.3.1.95:8001
+http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.95:8001
 #EXTINF:-1 tvg-id="淘娱乐" tvg-name="淘娱乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/淘娱乐.png" group-title="🐠影视频道",IPTV淘娱乐
-http://114.250.20.79:4022/rtp/239.3.1.100:8001
+http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.100:8001
 #EXTINF:-1 tvg-id="淘电影" tvg-name="淘电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/淘 电 影.png" group-title="🐠影视频道",IPTV淘电影
-http://114.250.20.79:4022/rtp/239.3.1.250:8001
+http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.250:8001
 #EXTINF:-1 tvg-id="新片放映" tvg-name="新片放映" tvg-logo="https://www.xn--rgv465a.top/tvlogo/IPTV经典电影.png" group-title="🐠影视频道",内地电影
 http://47.100.80.251:50001/619495952
 #EXTINF:-1 tvg-id="香港电影" tvg-name="香港电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/IPTV经典电影.png" group-title="🐠影视频道",香港电影
