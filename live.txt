@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/筑家.png"  group-title="🌐央视咪咕",<12.1> 🎀🇨🇳更新数字2线🇨🇳🎀
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/筑家.png"  group-title="🌐央视咪咕",<12.3> 🎀🇨🇳更新香港卫视🇨🇳🎀
 http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv
 http://58.210.97.102:1234/609158151
 http://116.233.9.39:18080/609158151
@@ -333,7 +333,7 @@ http://123.115.202.110:5001/fengshows-chinese.flv?live=1
 http://117.66.250.157:5003/fengshows-info.flv?live=1
 http://123.115.202.110:5001/fengshows-info.flv?live=1
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港频道.png" group-title="🌊海峡三地",凤凰香港(港)
-http://zdxing.com:2222/fengshows-hongkong.flv
+http://117.66.250.157:5003/fengshows-hongkong.flv?live=1
 http://123.115.202.110:5001/fengshows-hongkong.flv?live=1
 #EXTINF:-1 tvg-id="环球电视" tvg-name="环球电视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港环球.png" group-title="🌊海峡三地",环球电视(港)
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
