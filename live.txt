@@ -219,7 +219,7 @@ http://220.169.109.72:802/udp/239.76.254.55:9000
 
 
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港卫视.png" group-title="📡卫视频道",香港卫视
-http://zdxing.com:2222/relay/hkstv-live.m3u8
+http://117.66.250.157:5003/proxy/hkstv-live.m3u8
 http://123.115.202.110:5001/proxy/hkstv-live.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡卫视频道",广东卫视
 http://konicax.wicp.net:8686/卫视/广东卫视?cors
@@ -327,10 +327,10 @@ http://woc.iiiya.cn:18888/rtp/239.61.2.228:9356
 
 
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视香港.png" group-title="🌊海峡三地",凤凰中文(港)
-http://zdxing.com:2222/fengshows-chinese.flv
+http://117.66.250.157:5003/fengshows-hongkong.flv?live=1
 http://123.115.202.110:5001/fengshows-chinese.flv?live=1
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视资讯.png" group-title="🌊海峡三地",凤凰资讯(港)
-http://zdxing.com:2222/fengshows-info.flv
+http://117.66.250.157:5003/fengshows-info.flv?live=1
 http://123.115.202.110:5001/fengshows-info.flv?live=1
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港频道.png" group-title="🌊海峡三地",凤凰香港(港)
 http://zdxing.com:2222/fengshows-hongkong.flv
