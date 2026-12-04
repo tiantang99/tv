@@ -1,13 +1,15 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/筑家.png"  group-title="🌐央视咪咕",<12.3> 🎀🇨🇳更新香港卫视🇨🇳🎀
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/筑家.png"  group-title="🌐央视咪咕",<12.3> 🎀🇨🇳更新港台频道🇨🇳🎀
 http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv
+https://tv.5gshangwang.cn/609158151
 http://58.210.97.102:1234/609158151
 http://116.233.9.39:18080/609158151
-http://47.100.80.251:50001/609158151
 http://101.43.82.170:1234/609158151
 http://114.228.118.193:7788/609158151
 http://27.215.49.205:7788/609158151
 http://121.29.157.53:7788/609158151
+http://47.100.80.251:50001/609158151
+
 
 
 
@@ -219,8 +221,8 @@ http://220.169.109.72:802/udp/239.76.254.55:9000
 
 
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港卫视.png" group-title="📡卫视频道",香港卫视
-http://117.66.250.157:5003/proxy/hkstv-live.m3u8
-http://123.115.202.110:5001/proxy/hkstv-live.m3u8
+http://123.115.202.110:5001/fengshows-hongkong.flv?live=1
+http://zdxing.com:2222/relay/hkstv-live.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡卫视频道",广东卫视
 http://konicax.wicp.net:8686/卫视/广东卫视?cors
 http://woc.iiiya.cn:18888/rtp/239.61.2.33:8192
@@ -327,44 +329,30 @@ http://woc.iiiya.cn:18888/rtp/239.61.2.228:9356
 
 
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视香港.png" group-title="🌊海峡三地",凤凰中文(港)
-http://117.66.250.157:5003/fengshows-hongkong.flv?live=1
 http://123.115.202.110:5001/fengshows-chinese.flv?live=1
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视资讯.png" group-title="🌊海峡三地",凤凰资讯(港)
-http://117.66.250.157:5003/fengshows-info.flv?live=1
 http://123.115.202.110:5001/fengshows-info.flv?live=1
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港频道.png" group-title="🌊海峡三地",凤凰香港(港)
-http://117.66.250.157:5003/fengshows-hongkong.flv?live=1
 http://123.115.202.110:5001/fengshows-hongkong.flv?live=1
 #EXTINF:-1 tvg-id="环球电视" tvg-name="环球电视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港环球.png" group-title="🌊海峡三地",环球电视(港)
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="🌊海峡三地",TVB翡翠台(港)
-http://iptv.4666888.xyz/iptv2A.php?id=28
+https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/明珠.png" group-title="🌊海峡三地",TVB明珠台(港)
-http://iptv.4666888.xyz/iptv2A.php?id=29
-#EXTINF:-1 tvg-id="翡翠台J1" tvg-name="翡翠台J1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBJ11.png" group-title="🌊海峡三地",TVB翡翠台J1(港)
-http://iptv.4666888.xyz/iptv2A.php?id=26
-#EXTINF:-1 tvg-id="翡翠台1" tvg-name="翡翠台1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB11.png" group-title="🌊海峡三地",TVB翡翠台1(港)
-http://iptv.4666888.xyz/iptv2A.php?id=25
-#EXTINF:-1 tvg-id="翡翠剧集" tvg-name="翡翠剧集" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBDRAMA.png" group-title="🌊海峡三地",TVB翡翠剧集(港)
-http://iptv.4666888.xyz/iptv2A.php?id=33
-#EXTINF:-1 tvg-id="HOY开视" tvg-name="HOY开视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/HOY77.png" group-title="🌊海峡三地",有线资讯台(港)
-http://iptv.4666888.xyz/iptv2A.php?id=35
-#EXTINF:-1 tvg-id="澳视" tvg-name="澳视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/澳视澳门HD.png" group-title="🌊海峡三地",澳视澳门(澳)
-http://iptv.4666888.xyz/iptv2A.php?id=19
-#EXTINF:-1 tvg-id="靖天电影" tvg-name="靖天电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天电影HD.png" group-title="🌊海峡三地",靖天中文台(台)
-http://iptv.4666888.xyz/iptv2A.php?id=15
-#EXTINF:-1 tvg-id="台视财经" tvg-name="台视财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/台视财经.png" group-title="🌊海峡三地",台视财经(台)
-http://iptv.4666888.xyz/iptv2A.php?id=54
-#EXTINF:-1 tvg-id="中视菁采" tvg-name="中视菁采" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中视菁采台.png" group-title="🌊海峡三地",中视菁采(台)
-http://iptv.4666888.xyz/iptv2A.php?id=13
-#EXTINF:-1 tvg-id="FOX" tvg-name="FOX" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Fox News.png" group-title="🌊海峡三地",FOX News美国新闻(美)
-http://iptv.4666888.xyz/iptv2A.php?id=46
-#EXTINF:-1 tvg-id="CNA" tvg-name="CNA" tvg-logo="https://www.xn--rgv465a.top/tvlogo/france24 1.png" group-title="🌊海峡三地",FRA News法国新闻(法)
-http://iptv.4666888.xyz/iptv2A.php?id=48
-#EXTINF:-1 tvg-id="CNA" tvg-name="CNA" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CNA-NEWS.png" group-title="🌊海峡三地",CNA News新加坡新闻(新)
-http://iptv.4666888.xyz/iptv2A.php?id=44
-#EXTINF:-1 tvg-id="TV5" tvg-name="TV5" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TV5MONDESTYLEHD.png" group-title="🌊海峡三地",T5 Style法国国际频道(法)
-http://iptv.4666888.xyz/iptv2A.php?id=39
+https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 tvg-id="星河" tvg-name="星河" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB无线星河.png" group-title="🌊海峡三地",TVB星河(港)
+https://cdn3.indevs.in/stream/live/tvbxh/
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVB Plus.png" group-title="🌊海峡三地",TVB Plus(港)
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-id="天映频道" tvg-name="天映频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映頻道.png" group-title="🌊海峡三地",天映频道(台)
+https://cdn3.indevs.in/stream/live/typd/
+#EXTINF:-1 tvg-id="欢喜台" tvg-name="欢喜台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ASTROHUAHEEDAI.png" group-title="🌊海峡三地",Astro 欢喜(马)
+https://cdn3.indevs.in/stream/live/hxt/ 
+#EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ASTROAEC.png" group-title="🌊海峡三地",Astro AEC(马)
+https://cdn3.indevs.in/stream/live/aec/
+#EXTINF:-1 tvg-id="Astro AOD" tvg-name="Astro AOD" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ASTROAOD.png" group-title="🌊海峡三地",Astro AOD(马)
+https://cdn3.indevs.in/stream/live/aod/
+
 
 
 
@@ -386,51 +374,43 @@ http://47.100.80.251:50001/619495952
 http://47.100.80.251:50001/625703337
 #EXTINF:-1 tvg-id="经典电影" tvg-name="经典电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/IPTV经典电影.png" group-title="🐠影视频道",经典电影
 http://120.238.84.45:9901/tsfile/live/1040_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="CNA" tvg-name="CNA" tvg-logo="https://www.xn--rgv465a.top/tvlogo/MEZZOLIVEHD.png" group-title="🐠影视频道",古典音乐剧
-http://iptv.4666888.xyz/iptv2A.php?id=47
-#EXTINF:-1 tvg-id="4K电影" tvg-name="4K电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/bestvqqdp.png" group-title="🐠影视频道",4K超清电影
+#EXTINF:-1 tvg-id="4K电影" tvg-name="4K电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/bestvqqdp.png" group-title="🐠影视频道",百事通电影(4K)
 http://konicax.wicp.net:8686/BesTV/BesTV 4k电影?cors
-#EXTINF:-1 tvg-id="MYTV" tvg-name="MYTV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/myTV SUPER.png" group-title="🐠影视频道",MYTV粤语剧1(港)
-http://iptv.4666888.xyz/iptv2A.php?id=22
-#EXTINF:-1 tvg-id="MYTV" tvg-name="MYTV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/myTV SUPER.png" group-title="🐠影视频道",MYTV粤语剧2(港)
-http://iptv.4666888.xyz/iptv2A.php?id=32
-#EXTINF:-1 tvg-id="MYTV" tvg-name="MYTV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/myTV SUPER.png" group-title="🐠影视频道",MYTV国语剧(港)
-http://iptv.4666888.xyz/iptv2A.php?id=34
-#EXTINF:-1 tvg-id="金光布袋戏" tvg-name="金光布袋戏" tvg-logo="https://www.xn--rgv465a.top/tvlogo/金光布袋戏.png" group-title="🐠影视频道",金光布袋戏(台)
-http://iptv.4666888.xyz/iptv2A.php?id=38
+#EXTINF:-1 tvg-id="华丽翡翠" tvg-name="华丽翡翠" tvg-logo="https://www.xn--rgv465a.top/tvlogo/华丽翡翠台.png" group-title="🐠影视频道",华丽翡翠台(港)
+https://cdn3.indevs.in/stream/live/hlt/
+#EXTINF:-1 tvg-id="千禧经典" tvg-name="千禧经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/千禧经典台.png" group-title="🐠影视频道",千禧经典台(港)
+https://cdn3.indevs.in/stream/live/tvbc/
+#EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天映经典台.png" group-title="🐠影视频道",天映经典台(台)
+https://cdn3.indevs.in/stream/live/ccm/
 
 
 
 
 
-#EXTINF:-1 tvg-id="劲爆体育" tvg-name="劲爆体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/劲爆体育.png" group-title="🏓体育频道",劲爆体育
+#EXTINF:-1 tvg-id="劲爆体育" tvg-name="劲爆体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/劲爆体育.png" group-title="🏓文体频道",劲爆体育
 http://221.7.49.226:50085/tsfile/live/0017_3.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/五星体育.png" group-title="🏓体育频道",五星体育
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/五星体育.png" group-title="🏓文体频道",五星体育
 http://konicax.wicp.net:8686/上海/五星体育?cors
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://www.xn--rgv465a.top/tvlogo/快乐垂钓.png" group-title="🏓体育频道",快乐垂钓
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://www.xn--rgv465a.top/tvlogo/快乐垂钓.png" group-title="🏓文体频道",快乐垂钓
 http://konicax.wicp.net:8686/地方/快乐垂钓?cors
-#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://www.xn--rgv465a.top/tvlogo/游戏风云.png" group-title="🏓体育频道",游戏风云
+#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://www.xn--rgv465a.top/tvlogo/游戏风云.png" group-title="🏓文体频道",游戏风云
 http://konicax.wicp.net:8686/上海/游戏风云?cors
-#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="https://www.xn--rgv465a.top/tvlogo/武术世界.png" group-title="🏓体育频道",武术世界
+#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="https://www.xn--rgv465a.top/tvlogo/武术世界.png" group-title="🏓文体频道",武术世界
 http://woc.iiiya.cn:18888/rtp/239.61.3.22:9652
-#EXTINF:-1 tvg-id="上海乐游" tvg-name="上海乐游" tvg-logo="https://www.xn--rgv465a.top/tvlogo/乐游 .png" group-title="🏓体育频道",上海乐游
+#EXTINF:-1 tvg-id="上海乐游" tvg-name="上海乐游" tvg-logo="https://www.xn--rgv465a.top/tvlogo/乐游 .png" group-title="🏓文体频道",魔都乐游
 http://konicax.wicp.net:8686/上海/乐游?cors
-#EXTINF:-1 tvg-id="林家渔妹" tvg-name="林家渔妹" tvg-logo="https://www.xn--rgv465a.top/tvlogo/来钓鱼吧.png" group-title="🏓体育频道",林家渔妹
+#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/生活时尚.png" group-title="🏓文体频道",生活时尚
+http://konicax.wicp.net:8686/上海/生活时尚?cors
+#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://www.xn--rgv465a.top/tvlogo/金色学堂.png" group-title="🏓文体频道",金色学堂
+http://konicax.wicp.net:8686/上海/金色学堂?cors
+#EXTINF:-1 tvg-id="林家渔妹" tvg-name="林家渔妹" tvg-logo="https://www.xn--rgv465a.top/tvlogo/来钓鱼吧.png" group-title="🏓文体频道",林家渔妹
 https://mursor.ottiptv.cc/douyu/9348805
-#EXTINF:-1 tvg-id="体育2台" tvg-name="体育2台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ELTA体2.png" group-title="🏓体育频道",爱尔达体育2台(台)
-http://iptv.4666888.xyz/iptv2A.php?id=12
-#EXTINF:-1 tvg-id="时尚运动" tvg-name="时尚运动" tvg-logo="https://www.xn--rgv465a.top/tvlogo/时尚运动X.png" group-title="🏓体育频道",时尚运动(韩)
-http://iptv.4666888.xyz/iptv2A.php?id=49
-#EXTINF:-1 tvg-id="美国格斗‌" tvg-name="美国格斗‌" tvg-logo="https://www.xn--rgv465a.top/tvlogo/FIGHT.png" group-title="🏓体育频道",美国格斗‌(美)
-http://iptv.4666888.xyz/iptv2A.php?id=59
 
 
 
 
 #EXTINF:-1 tvg-id="梦工厂" tvg-name="梦工厂" tvg-logo="https://www.xn--rgv465a.top/tvlogo/bestvbbdh.png" group-title="🎭️动画频道",百视通动画(4K)
 http://konicax.wicp.net:8686/BesTV/BesTV 4k动画?cors
-#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://www.xn--rgv465a.top/tvlogo/金色学堂.png" group-title="🎭️动画频道",金色学堂
-http://konicax.wicp.net:8686/上海/金色学堂?cors
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷动画" tvg-logo="https://www.xn--rgv465a.top/tvlogo/卡酷动画.png" group-title="🎭️动画频道",卡酷少儿
 http://konicax.wicp.net:8686/卫视/卡酷少儿?cors
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://www.xn--rgv465a.top/tvlogo/金鹰卡通.png" group-title="🎭️动画频道",金鹰卡通
