@@ -340,28 +340,22 @@ https://cdn3.indevs.in/stream/tvb/fct/
 https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/澳门莲花.png" group-title="🌊海峡国际",澳门莲花(澳)
 http://124.77.81.21:1905/relay/lotustv-live.m3u8
-#EXTINF:-1 tvg-id="天映频道" tvg-name="天映频道" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大立电视台.png" group-title="🌊海峡国际",台湾大立(台)
-http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CNNNews.png" group-title="🌊海峡国际",CNN News美国有线新闻(美)
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Reuters.png" group-title="🌊海峡国际",Reuters 60路透社新闻
+http://124.77.81.21:1905/proxy/xumo-99951197.m3u8
+#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ABCTV1.png" group-title="🌊海峡国际",ABC News美国广播新闻(美)
+http://124.77.81.21:1905/proxy/xumo-99951517.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/RTNews.png" group-title="🌊海峡国际",RTN News俄罗斯新闻(俄)
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
-#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/france24 1.png" group-title="🌊海峡国际",FRA News法国24E新闻(法)
+#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/france24 1.png" group-title="🌊海峡国际",FRA News法国24H新闻(法)
 http://124.77.81.21:1905/asian-live-france24-en
-#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/GB-NEWS.png" group-title="🌊海峡国际",GBN News英国广播新闻(英)
-https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/bbc_news1.png" group-title="🌊海峡国际",BBC News英国广播新闻(英
+http://124.77.81.21:1905/proxy/xumo-99951298.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CNA-NEWS.png" group-title="🌊海峡国际",CNA News新加坡新闻(新)
 http://124.77.81.21:1905/asian-live-cna
-#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/GLOBALNEWS .png" group-title="🌊海峡国际",Global News‌加拿大新闻(加)
-https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/YTN-News.png" group-title="🌊海峡国际",YTN News韩联社新闻(韩)
 http://124.77.81.21:1905/proxy/asian-live-ytn.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/nhk-world.png" group-title="🌊海峡国际",NHK World日本对外传媒(日)
 http://124.77.81.21:1905/proxy/asian-live-nhk-world.m3u8
-#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ThaiPBS.png" group-title="🌊海峡国际",PBS Thai泰国公共广播(泰)
-http://124.77.81.21:1905/overseas-thai-pbs
-#EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/BRICS.png" group-title="🌊海峡国际",TV Brics金砖国家电视(俄)
-https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/fashiontv.png" group-title="🌊海峡国际",FashionTV巴黎时尚电视(奢华)
 http://124.77.81.21:1905/overseas-fashiontv-paris-l-original
 
@@ -404,7 +398,10 @@ https://cdn3.indevs.in/stream/live/typd/
 
 
 
-
+#EXTINF:-1 tvg-id="FIFA" tvg-name="FIFA" tvg-logo="https://www.xn--rgv465a.top/tvlogo/FIFA.png" group-title="🏓文体频道",FIFA+足球世界杯
+http://124.77.81.21:1905/overseas-fifa
+#EXTINF:-1 tvg-id="劲爆体育" tvg-name="劲爆体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/MTRSPT.png" group-title="🏓文体频道",MTRSPT1赛车运动
+http://124.77.81.21:1905/overseas-mtrspt1
 #EXTINF:-1 tvg-id="劲爆体育" tvg-name="劲爆体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/劲爆体育.png" group-title="🏓文体频道",劲爆体育
 http://221.7.49.226:50085/tsfile/live/0017_3.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/五星体育.png" group-title="🏓文体频道",五星体育
