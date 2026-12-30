@@ -332,29 +332,24 @@ http://101.81.84.31:18080/fengshows-info.flv?live=1
 http://101.81.84.31:18080/fengshows-hongkong.flv?live=1
 #EXTINF:-1 tvg-id="环球电视" tvg-name="环球电视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港环球.png" group-title="🌊海峡国际",环球电视(港)
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/翡翠台.png" group-title="🌊海峡国际",TVB翡翠台(港)
-https://cdn3.indevs.in/stream/tvb/fct/
-#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/明珠.png" group-title="🌊海峡国际",TVB明珠台(港)
-https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花" tvg-logo="https://www.xn--rgv465a.top/tvlogo/澳门莲花.png" group-title="🌊海峡国际",澳门莲花(澳)
 http://101.81.84.31:18080/relay/lotustv-live.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Reuters.png" group-title="🌊海峡国际",Reuters 60路透社新闻
-http://101.81.84.31:18080/proxy/xumo-99951197.m3u8
+http://201.5.97.228:1905/proxy/xumo-99951197.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ABCTV1.png" group-title="🌊海峡国际",ABC News美国广播新闻(美)
-http://101.81.84.31:18080/proxy/xumo-99951517.m3u8
+http://201.5.97.228:1905/proxy/xumo-99951517.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/RTNews.png" group-title="🌊海峡国际",RTN News俄罗斯新闻(俄)
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/france24 1.png" group-title="🌊海峡国际",FRA News法国24H新闻(法)
-http://101.81.84.31:18080/asian-live-france24-fr
+http://201.5.97.228:1905/asian-live-france24-fr
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/bbc_news1.png" group-title="🌊海峡国际",BBC News英国广播新闻(英
-http://101.81.84.31:18080/proxy/xumo-99951298.m3u8
+http://201.5.97.228:1905/proxy/xumo-99951298.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CNA-NEWS.png" group-title="🌊海峡国际",CNA News新加坡新闻(新)
-http://101.81.84.31:18080/asian-live-cna
+http://201.5.97.228:1905/asian-live-cna
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/YTN-News.png" group-title="🌊海峡国际",YTN News韩联社新闻(韩)
-http://101.81.84.31:18080/proxy/asian-live-ytn.m3u8
+http://201.5.97.228:1905/proxy/asian-live-ytn.m3u8
 #EXTINF:-1 tvg-id="国际" tvg-name="国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/nhk-world.png" group-title="🌊海峡国际",NHK World日本对外传媒(日)
-http://101.81.84.31:18080/proxy/asian-live-nhk-world.m3u8
-
+http://201.5.97.228:1905/proxy/asian-live-nhk-world.m3u8
 
 
 #EXTINF:-1 tvg-id="影迷电影" tvg-name="影迷电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC家庭影院.png" group-title="🐠影视频道",CHC家庭影院
